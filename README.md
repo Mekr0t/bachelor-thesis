@@ -2,6 +2,16 @@
 
 A natural language interface for the **Dobot Magician robotic arm**, built as a bachelor's thesis project. Users speak or type commands in Slovak (or English), and an LLM translates them into precise robot movements — including an advanced computer-vision pipeline that picks and places physical letter tiles to spell words.
 
+![The arm spelling the word AUTO from scattered letter tiles](docs/arm-spelling.gif)
+
+*Locating, picking and placing letter tiles to spell a word. Recorded at 4x speed.*
+
+**[Full demo video (1:46)](https://youtu.be/G8qFMYnTFTk)** — movement commands, calibration,
+word spelling and scene description. Spoken commands are in Slovak; what the arm does is the
+part that matters.
+
+[Thesis (PDF)](thesis.pdf) · [User manual](user_manual.pdf) · [System manual](system_manual.pdf)
+
 ---
 
 ## Tech Stack
@@ -147,8 +157,8 @@ The LLM receives the function result and generates a final conversational reply 
 ### Installation
 
 ```bash
-git clone https://github.com/IKS-TUKE-studenti-2025-2026/BP-Safranko
-cd dobot_copy
+git clone https://github.com/Mekr0t/bachelor-thesis
+cd bachelor-thesis
 pip install -r requirements.txt
 ```
 
